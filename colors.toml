@@ -1,0 +1,34 @@
+# Mac OS 8 "Platinum" — grey chrome, white documents, lavender highlights
+mode = "light"
+
+accent = "#4c4c99"
+selection = "#ccccff"
+muted = "#777777"
+
+background = "#ffffff"
+dark_background = "#eeeeee"
+darker_background = "#cccccc"
+lighter_background = "#dddddd"
+
+foreground = "#000000"
+dark_foreground = "#555555"
+light_foreground = "#000000"
+bright_foreground = "#000000"
+
+red = "#b00000"
+yellow = "#806000"
+green = "#007000"
+cyan = "#006a80"
+blue = "#0000a8"
+magenta = "#7a0080"
+
+bright_red = "#dd0000"
+bright_yellow = "#c08000"
+bright_green = "#00a000"
+bright_cyan = "#0090b0"
+bright_blue = "#0000d4"
+bright_magenta = "#a000b0"
+
+# Classic 1px black window outline
+hyprland_active_border = "rgb(000000)"
+hyprland_inactive_border = "rgb(777777)"
