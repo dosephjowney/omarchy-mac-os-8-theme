@@ -134,10 +134,9 @@ border-alpha     = 1.0
 # border-width     = 2
 
 [tooltip]
-# Hover tooltips across the bar, panels, and buttons. background-alpha of
-# 0.97 mirrors the legacy hard-coded tooltip opacity.
+# Hover tooltips across the bar, panels, and buttons (100% opaque Platinum).
 background       = "#ffffcc"
-background-alpha = 0.97
+background-alpha = 1.0
 text             = "#000000"
 border           = "#000000"
 border-alpha     = 1.0
@@ -213,7 +212,7 @@ accent           = "#4c4c99"
 # border-alpha applies to all three border states (they are mutually
 # exclusive in time).
 background       = "#ffffff"
-background-alpha = 0.8
+background-alpha = 1.0
 text             = "#000000"
 placeholder      = "#575757"
 text-error       = "#b00000"
